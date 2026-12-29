@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Descubra quais dos sete pilares da prosperidade precisam da tua atenção. Diagnóstico financeiro personalizado, exercícios, plano de 30 dias e temas para constelar.">
+<meta name="description" content="Descubra o que está travando a tua prosperidade e receba um direcionamento personalizado para começar a transformar a tua vida financeira ainda hoje.">
 <meta name="theme-color" content="#014d26">
 <title>Diagnóstico Financeiro — Os 7 Pilares da Prosperidade</title>
 <style>
@@ -25,6 +25,13 @@
 .constellation .section-head h2{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:650;font-size:clamp(1.85rem,4.5vw,2.65rem);letter-spacing:-.045em;line-height:1.17}
 .constellation .theme h3{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1.19rem;font-weight:650;line-height:1.3}
 @media(max-width:700px){.hero-offer{margin:19px auto 18px}}
+
+/* Abertura comercial: a mensagem e a oferta aparecem antes do gráfico. */
+.hero .hero-identification{max-width:690px;margin:14px auto;font-size:clamp(1.04rem,2vw,1.2rem)}
+.hero .hero-promise{max-width:740px;color:#f2d68c;font-weight:600;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.45;margin:16px auto}
+.hero .radar{margin:28px auto 0;width:min(100%,350px)}
+.pain-last{grid-column:1/-1}
+@media(max-width:700px){.hero h1{font-size:clamp(2.35rem,9vw,3.6rem)}.hero .hero-promise{margin:13px auto}.hero .radar{margin-top:24px}.pain-last{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -32,37 +39,40 @@
 <section class="hero">
 <div class="wrap">
 <h1>Você sabe o que está travando a tua prosperidade?</h1>
-<figure class="radar">
-<svg viewBox="0 0 440 320" role="img" aria-label="Gráfico ilustrativo dos sete pilares da prosperidade" id="radar"></svg>
-<figcaption>Exemplo ilustrativo dos sete pilares</figcaption>
-</figure>
-<p>Descubra qual dos sete pilares da prosperidade precisa da tua atenção e receba um direcionamento personalizado para a tua vida financeira.</p>
+
+<p class="hero-identification">Você trabalha, se dedica, busca novas oportunidades, mas sente que a tua vida financeira não avança como gostaria?</p>
+<p class="hero-promise">Descubra o que está dificultando a tua prosperidade e receba um direcionamento personalizado para começar a transformar a tua vida financeira ainda hoje.</p>
 <div class="hero-offer">
 <span class="old-price">De <del>R$ 69,90</del> por</span>
 <strong class="hero-price">R$ 19,90</strong>
 <span class="installments">ou 4x de R$ 5,42 <small>no cartão</small></span>
 </div>
-<button class="btn" type="button" data-checkout>Iniciar meu diagnóstico <span aria-hidden="true">→</span></button>
-<span class="micro">35 perguntas · Resultado personalizado</span>
+<button class="btn" type="button" data-checkout>Quero descobrir o que me trava <span aria-hidden="true">→</span></button>
+<span class="micro">Acesso após a compra · Resultado personalizado</span>
+<figure class="radar">
+<svg viewBox="0 0 440 320" role="img" aria-label="Gráfico ilustrativo dos sete pilares da prosperidade" id="radar"></svg>
+<figcaption>Exemplo ilustrativo dos sete pilares</figcaption>
+</figure>
 </div>
 </section>
 <section class="section">
 <div class="wrap">
-<div class="section-head"><h2>Você trabalha, se dedica, mas sente que a vida financeira não avança?</h2><p>Reconhece alguma dessas situações na tua vida?</p></div>
+<div class="section-head"><h2>Você se reconhece em alguma dessas situações?</h2></div>
 <div class="pain-grid">
-<div class="pain"><span class="mark">✓</span><span>Você trabalha muito, mas parece que o dinheiro nunca fica.</span></div>
-<div class="pain"><span class="mark">✓</span><span>Você tem dificuldade de cobrar e receber pelo teu trabalho.</span></div>
-<div class="pain"><span class="mark">✓</span><span>Você percebe que repete dificuldades financeiras vividas na tua família.</span></div>
-<div class="pain"><span class="mark">✓</span><span>Você tem dons e talentos, mas não consegue transformá-los em renda.</span></div>
-<div class="pain"><span class="mark">✓</span><span>Você sente medo de crescer ou assumir novas oportunidades.</span></div>
-<div class="pain"><span class="mark">✓</span><span>Você quer organizar a tua vida financeira, mas não sabe por onde começar.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Trabalha muito, mas parece que o dinheiro nunca fica.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Ganha dinheiro, mas não consegue construir patrimônio.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Tem muitos talentos, mas não consegue ganhar dinheiro com eles.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Percebe que repete as mesmas dificuldades financeiras dos teus pais.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Sente dificuldade de cobrar e receber pelo teu trabalho.</span></div>
+<div class="pain"><span class="mark">✓</span><span>Ajuda todo mundo financeiramente, mas acaba te deixando por último.</span></div>
+<div class="pain pain-last"><span class="mark">✓</span><span>Entra ano e sai ano, e a tua realidade financeira continua praticamente a mesma.</span></div>
 </div>
-<p class="conclusion">Antes de colocar ganhar mais dinheiro nas tuas metas de 2027, compreenda o que precisa mudar na tua relação com a prosperidade.</p>
+<p class="conclusion">Você não precisa continuar repetindo essa história sem compreender o que está acontecendo.</p>
 </div>
 </section>
 <section class="section soft">
 <div class="wrap">
-<div class="section-head"><h2>Muito além dos números</h2><p>Um olhar para o dinheiro através do desenvolvimento emocional, da Constelação Familiar e Empresarial e da gestão financeira.</p></div>
+<div class="section-head"><h2>Entenda o que precisa mudar para prosperar</h2><p>Através de um olhar para o dinheiro baseado no desenvolvimento emocional, na Constelação Familiar e Empresarial e na gestão financeira, você vai identificar quais áreas precisam da tua atenção, quais comportamentos precisa transformar e quais temas pode aprofundar em uma constelação.</p><p><strong>Uma experiência de autoconhecimento com direcionamentos que você pode começar a colocar em prática ainda hoje.</strong></p></div>
 <div class="pillars">
 <article class="pillar"><span class="num">01</span><div><h3>Relação emocional com o dinheiro</h3><p>Reconheça o medo, a ansiedade, a culpa e os sentimentos que influenciam tuas escolhas financeiras.</p></div></article>
 <article class="pillar"><span class="num">02</span><div><h3>Heranças e lealdades familiares</h3><p>Identifique comportamentos, crenças e responsabilidades financeiras aprendidas na tua história familiar.</p></div></article>
@@ -77,8 +87,8 @@
 <section class="section">
 <div class="wrap result-wrap">
 <div class="copy">
-<h2>Um resultado feito a partir das tuas respostas</h2>
-<p>Ao finalizar as 35 perguntas, você receberá o teu Mapa da Prosperidade. O resultado identifica as áreas que merecem mais atenção e oferece um caminho para começar.</p>
+<h2>Descubra por onde começar</h2>
+<p>Ao finalizar as 35 perguntas, você receberá o teu Mapa da Prosperidade, com um resultado personalizado para compreender o que está dificultando teu crescimento e quais são os próximos passos para começar a construir uma realidade diferente.</p>
 <ul class="checks"><li><span class="mark">✓</span>Compreensão dos sete pilares</li><li><span class="mark">✓</span>Exercícios de reflexão e desenvolvimento pessoal</li><li><span class="mark">✓</span>Ações práticas para organizar tua vida financeira</li><li><span class="mark">✓</span>Plano de prosperidade de 30 dias</li></ul>
 <button class="btn green" type="button" data-checkout>Quero conhecer meu resultado <span aria-hidden="true">→</span></button>
 </div>
@@ -115,7 +125,7 @@
 <div class="wrap">
 <div class="offer">
 <h2>Diagnóstico Financeiro</h2>
-<p class="sub">Os 7 Pilares da Prosperidade</p>
+<p class="sub">Descubra o que está travando a tua prosperidade.</p>
 <ul class="checks">
 <li><span class="mark">✓</span>Diagnóstico interativo com 35 perguntas</li>
 <li><span class="mark">✓</span>Mapa personalizado dos sete pilares</li>
@@ -153,7 +163,7 @@
 <dialog class="preview-dialog" id="checkout-preview"><h3>Checkout em configuração</h3><p>Esta é a prévia da página de vendas. O link de pagamento deste produto ainda será inserido.</p><form method="dialog"><button class="btn green">Voltar à página</button></form></dialog>
 <script>
 // Insira aqui o link de checkout específico deste produto quando for fornecido.
-const CHECKOUT_URL = "";
+const CHECKOUT_URL = "https://pay.kiwify.com.br/H350RkS";
 const sample=[["Merecimento",18],["Heranças familiares",16],["Carreira",14],["Talentos",12],["Relação emocional",10],["Crescimento",8],["Gestão financeira",6]];
 document.getElementById("sample-bars").innerHTML=sample.map(([label,n])=>`<div class="result-row"><div class="result-label"><span>${label}</span><span>${n}/20</span></div><div class="bar"><i class="${n>=13?"high":""}" style="width:${n*5}%"></i></div></div>`).join("");
 const names=["Emocional","Família","Merecimento","Talentos","Carreira","Gestão","Crescimento"],scores=[10,16,18,12,14,6,8];
